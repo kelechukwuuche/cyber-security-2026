@@ -147,6 +147,52 @@ Following a review of its onboarding and offboarding procedures, management asks
 
 
 
+### b) Sucks or Succeeds – Evaluating Kybermittari
+
+**When it could be useless:**
+
+- **Inflated answers:** Staff rate practices as implemented without checking evidence, producing an unrealistic maturity assessment.
+- **Limited participation:** Involving only IT can overlook business processes, HR responsibilities and operational risks.
+- **No action afterwards:** Findings are recorded, but no one owns the improvements or follows up.
+- **Chasing scores:** Management focuses on a high maturity rating rather than fixing real weaknesses.
+
+For example, an organisation might claim that access management is effective even though former contractors still have active accounts.
+
+**When it could be useful:**
+
+- **Honest, evidence-based discussion:** Different departments agree on what is actually implemented.
+- **Clear priorities:** Weak practices lead to specific improvement actions, owners and deadlines.
+- **Management involvement:** Leaders provide the support and resources needed to act on findings.
+- **Regular reassessment:** Comparing assessments over time helps track whether improvements work.
+
+In our fictional Northstar Software Ltd assessment, HR, IT, cybersecurity and quality assurance identified delays in removing contractor access. The team could use this finding to improve offboarding and check progress in a later assessment.
+
+**My reflection:** Kybermittari succeeds when it turns honest cross-functional assessment into practical improvements. It becomes a paperwork exercise when scores are treated as the final goal.
+
+### c) Competition – Alternatives to Kybermittari
+
+Two alternatives to Kybermittari are **NIST Cybersecurity Framework (CSF) 2.0** and the **Cybersecurity Capability Maturity Model (C2M2)**.
+
+#### 1. NIST Cybersecurity Framework (CSF) 2.0
+
+NIST CSF helps organisations identify and manage cybersecurity risks through six functions: **Govern, Identify, Protect, Detect, Respond, and Recover**.
+
+- **Benefit:** Flexible and suitable for organisations of different sizes and sectors. It provides a common language for discussing cybersecurity risks.
+- **Downside:** It does not provide Kybermittari's built-in, practice-by-practice maturity scoring; organisations must choose how to measure progress.
+
+#### 2. Cybersecurity Capability Maturity Model (C2M2)
+
+C2M2, developed by the US Department of Energy, assesses cybersecurity capabilities using maturity indicator levels **0–3** across different domains.
+
+- **Benefit:** Provides detailed practices and a clear way to assess maturity and plan improvements.
+- **Downside:** Completing a detailed assessment can require significant time and specialist input. Its background in the energy sector may make some guidance less immediately relevant to other organisations.
+
+#### My reflection
+
+I would choose **Kybermittari** for a Finnish organisation seeking a structured maturity assessment and locally relevant guidance. **NIST CSF 2.0** would be useful for high-level risk management discussions, while **C2M2** offers another detailed maturity-assessment approach. These are related frameworks: Kybermittari was developed using C2M2 and mappings to NIST CSF.
+
+
+
 
 
 ### Sources
@@ -154,6 +200,8 @@ Following a review of its onboarding and offboarding procedures, management asks
 - Traficom, [*Cybermeter User Guide*, Version 1.0, pp. 10–14, 23](https://terokarvinen.com/kybermittari/files/Kybermittari_Cybermeter_User_Guide_V1.pdf).
 - Traficom, [*Kybermittari Assessment Tool v2.1*](https://terokarvinen.com/kybermittari/files/Kybermittarin%20arviointity%C3%B6kalu_v2.1_20230829.xlsx), ACCESS domain, “Establish and Maintain Identities”, practices 1a–1c.
 - Fictional meeting scenario and practice ratings created for coursework; they do not represent a real company's assessment.
+- [NIST – Cybersecurity Framework 2.0](https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20)
+- [US Department of Energy – C2M2](https://www.energy.gov/ceser/cybersecurity-capability-maturity-model-c2m2)
 
 
 
